@@ -1,5 +1,3 @@
-### Meshdep Wiki
-
 **Purpose:**
 This repository was made to support development during a student project in distributed systems. The system, in broad strokes, can be described as a network of a server, a flask web server and clients running on remote systems. The overall purpose of the system, however, is to store files for front-end users connecting to the web-server. These files can later be downloaded on another system using their credentials, or deleted for that matter.
 
