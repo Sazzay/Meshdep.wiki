@@ -10,3 +10,5 @@ _Flask web-server_=><br>
 _Create .mjob_ =><br>
 _Nodeserver perform .mjob_ =><br>
 _Nodeclient process data_<br>
+
+A more in depth example of the above can be found under Technology on the right.
