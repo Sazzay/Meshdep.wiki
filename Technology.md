@@ -1,4 +1,4 @@
-![](https://i.imgur.com/zkWsEmb.png)
+![](https://i.imgur.com/O8K2OE4.png)
 
 ### Upload Procedure
 So what is going on here, well let's assume that we have the user ServerRobban@Volvo740.se making a request to upload a file "volvo740.jpg" to the website. The request would be performed as follows:<br>
