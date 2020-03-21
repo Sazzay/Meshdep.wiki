@@ -5,7 +5,7 @@ If you the templates, you can find them below and manually configuring by settin
 
 When configuring make sure to pay attention to what the parenthesis are saying, it can be a little confusing while configuring node.py as it is requesting two ip addresses. To clarify this:<br>
 
-**[CONFIG] IP address (.. to listen to): ** means that it is configuring the devices IP address where as the next option, that is **[CONFIG] IP address (.. to connect to): ** is configuring the connection to the remote node_server.py
+**IP address (.. to listen to)** means that it is configuring the devices IP address where as the next option, that is **IP address (.. to connect to)** is configuring the connection to the remote node_server.py
 
 ## Templates, place in Meshdep/conf/<confname>.mconf
 
