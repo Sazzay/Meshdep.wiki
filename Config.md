@@ -1,7 +1,7 @@
 ### Configuration
 By default, the repository has 3 extensionless files called initial_web, initial_server and initial_db. These indicate to the programs web_server.py, node_server.py and node.py that it's marked for initial configuration, which will take you through a step by step input() process to determine what configuration you want for your program.<br>
 
-If you the templates, you can find them below and manually configuring by setting them up in the conf folder and removing initial files, this is not necessary but good if you don't wanna get prompted every time on start up.<br>
+If you instead want the templates, you can find them below and manually configuring by setting them up in the conf folder and removing initial files, this is not necessary but good if you don't wanna get prompted every time on start up.<br>
 
 When configuring make sure to pay attention to what the parenthesis are saying, it can be a little confusing while configuring node.py as it is requesting two ip addresses. To clarify this:<br>
 
