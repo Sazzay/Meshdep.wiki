@@ -1,3 +1,9 @@
+### ER
+Has only been tested on MariaDB and uses the below structure, queries can be found below the ER-diagram.
+
+![](https://i.imgur.com/mk6XVRb.png)
+
+### Queries
 CREATE TABLE `files` (<br>
 	`FileId` INT(32) NOT NULL AUTO_INCREMENT,<br>
 	`UserName` VARCHAR(100) NULL DEFAULT '0',<br>
