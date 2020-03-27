@@ -12,4 +12,4 @@ Noty<br>
 pip install mysql.connector<br>
 pip install flask<br>
 pip install psutil<br>
-sudo apt install mariadb-server<br>
+(yum / apt) mariadb-server<br>
