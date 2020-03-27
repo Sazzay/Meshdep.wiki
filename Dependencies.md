@@ -12,3 +12,4 @@ Noty<br>
 pip install mysql.connector<br>
 pip install flask<br>
 pip install psutil<br>
+MariaDB<br>
