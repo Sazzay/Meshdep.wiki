@@ -1,0 +1,28 @@
+CREATE TABLE `files` (
+	`FileId` INT(32) NOT NULL AUTO_INCREMENT,
+	`UserName` VARCHAR(100) NULL DEFAULT '0',
+	`NodeId` VARCHAR(100) NULL DEFAULT '0',
+	`LastModified` VARCHAR(100) NULL DEFAULT '0',
+	`Path` VARCHAR(100) NULL DEFAULT '0',
+	`Size` BIGINT(64) NULL DEFAULT '0',
+	`Filename` VARCHAR(100) NULL DEFAULT '0',
+	`NodeProgress` INT(11) NULL DEFAULT '0',
+	PRIMARY KEY (`FileId`),
+	UNIQUE INDEX `UniqueConstraints` (`UserName`, `NodeId`, `Path`, `Filename`)
+)
+COLLATE='latin1_swedish_ci'
+ENGINE=InnoDB
+AUTO_INCREMENT=1849
+;
+
+CREATE TABLE `users` (
+	`UserId` INT(32) NOT NULL AUTO_INCREMENT,
+	`UserName` VARCHAR(100) NULL DEFAULT '0',
+	`Password` VARCHAR(100) NULL DEFAULT '0',
+	PRIMARY KEY (`UserId`),
+	UNIQUE INDEX `UniqueUser` (`UserName`)
+)
+COLLATE='latin1_swedish_ci'
+ENGINE=InnoDB
+AUTO_INCREMENT=34
+;
